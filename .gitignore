@@ -1,0 +1,4 @@
+testResults.xml
+coverage.xml
+*.html
+!docs/*.html

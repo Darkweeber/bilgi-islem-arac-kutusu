@@ -1,0 +1,10 @@
+{
+  "hedefler": [
+    { "ad": "Varsayılan ağ geçidi", "hedef": "192.168.1.1" },
+    { "ad": "HBYS uygulama sunucusu", "hedef": "hbys.hastane.local:443" },
+    { "ad": "HBYS veritabanı", "hedef": "db.hastane.local:1521" },
+    { "ad": "Etki alanı denetleyicisi (LDAP)", "hedef": "dc01.hastane.local:389" },
+    { "ad": "DNS", "hedef": "8.8.8.8:53" },
+    { "ad": "İnternet (Sağlık Bakanlığı)", "hedef": "www.saglik.gov.tr:443" }
+  ]
+}
