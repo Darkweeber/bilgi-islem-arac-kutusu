@@ -33,17 +33,18 @@ jobs:
       fail-fast: false
       matrix:
         kabuk: [powershell, pwsh]
+    defaults:
+      run:
+        shell: ${{ matrix.kabuk }}
     steps:
       - uses: actions/checkout@v4
 
       - name: Pester kurulumu
-        shell: ${{ matrix.kabuk }}
         run: |
           Set-PSRepository -Name PSGallery -InstallationPolicy Trusted
           Install-Module -Name Pester -MinimumVersion 5.5.0 -Scope CurrentUser -Force -SkipPublisherCheck
 
       - name: Testler
-        shell: ${{ matrix.kabuk }}
         run: |
           Import-Module -Name Pester -MinimumVersion 5.5.0
           $ayar = New-PesterConfiguration
